@@ -1,0 +1,6 @@
+{
+  "name": "Sulih Suara Animasi AI Studio",
+  "description": "Generator naskah sulih suara (voice acting) animasi terstruktur dengan penanda jeda, petunjuk emosi, rekomendasi suara AI, preview interaktif, dan penyimpanan session / Cloudflare KV.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
